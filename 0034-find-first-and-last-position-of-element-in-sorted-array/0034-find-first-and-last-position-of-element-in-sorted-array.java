@@ -4,6 +4,7 @@ class Solution {
         int last = findLast(nums, target);
         return new int[]{first, last};
     }
+
     private int findFirst(int[] nums, int target){
         int n = nums.length;
         int low = 0;
@@ -22,13 +23,14 @@ class Solution {
         }
         return ans;
     }
+
     private int findLast(int[] nums, int target){
         int n = nums.length;
         int low = 0;
         int high = n-1;
         int ans = -1;
         while(low <= high){
-             int mid = (low+high)/2;
+            int mid = (low+high)/2;
             if(nums[mid] == target){
                 ans = mid;
                 low = mid+1;
