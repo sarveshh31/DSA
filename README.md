@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sarveshh31/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0066-plus-one](https://github.com/sarveshh31/DSA/tree/master/0066-plus-one) |
+| [0085-maximal-rectangle](https://github.com/sarveshh31/DSA/tree/master/0085-maximal-rectangle) |
 | [0189-rotate-array](https://github.com/sarveshh31/DSA/tree/master/0189-rotate-array) |
 | [0474-ones-and-zeroes](https://github.com/sarveshh31/DSA/tree/master/0474-ones-and-zeroes) |
 | [0717-1-bit-and-2-bit-characters](https://github.com/sarveshh31/DSA/tree/master/0717-1-bit-and-2-bit-characters) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/sarveshh31/DSA/tree/master/0085-maximal-rectangle) |
 | [0474-ones-and-zeroes](https://github.com/sarveshh31/DSA/tree/master/0474-ones-and-zeroes) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/sarveshh31/DSA/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/sarveshh31/DSA/tree/master/1262-greatest-sum-divisible-by-three) |
@@ -180,10 +182,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/sarveshh31/DSA/tree/master/0085-maximal-rectangle) |
 | [3834-minimum-operations-to-convert-all-elements-to-zero](https://github.com/sarveshh31/DSA/tree/master/3834-minimum-operations-to-convert-all-elements-to-zero) |
 ## Monotonic Stack
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/sarveshh31/DSA/tree/master/0085-maximal-rectangle) |
 | [3834-minimum-operations-to-convert-all-elements-to-zero](https://github.com/sarveshh31/DSA/tree/master/3834-minimum-operations-to-convert-all-elements-to-zero) |
 ## Number Theory
 |  |
@@ -196,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/sarveshh31/DSA/tree/master/0085-maximal-rectangle) |
 | [0840-magic-squares-in-grid](https://github.com/sarveshh31/DSA/tree/master/0840-magic-squares-in-grid) |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/sarveshh31/DSA/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
 | [2625-increment-submatrices-by-one](https://github.com/sarveshh31/DSA/tree/master/2625-increment-submatrices-by-one) |
