@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2618-maximize-the-minimum-powered-city](https://github.com/sarveshh31/DSA/tree/master/2618-maximize-the-minimum-powered-city) |
 | [2625-increment-submatrices-by-one](https://github.com/sarveshh31/DSA/tree/master/2625-increment-submatrices-by-one) |
 | [2753-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/sarveshh31/DSA/tree/master/2753-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
+| [2943-maximize-area-of-square-hole-in-grid](https://github.com/sarveshh31/DSA/tree/master/2943-maximize-area-of-square-hole-in-grid) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/sarveshh31/DSA/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/sarveshh31/DSA/tree/master/3201-find-the-maximum-length-of-valid-subsequence-i) |
 | [3433-count-mentions-per-user](https://github.com/sarveshh31/DSA/tree/master/3433-count-mentions-per-user) |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2054-two-best-non-overlapping-events](https://github.com/sarveshh31/DSA/tree/master/2054-two-best-non-overlapping-events) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/sarveshh31/DSA/tree/master/2274-keep-multiplying-found-values-by-two) |
 | [2402-meeting-rooms-iii](https://github.com/sarveshh31/DSA/tree/master/2402-meeting-rooms-iii) |
+| [2943-maximize-area-of-square-hole-in-grid](https://github.com/sarveshh31/DSA/tree/master/2943-maximize-area-of-square-hole-in-grid) |
 | [3433-count-mentions-per-user](https://github.com/sarveshh31/DSA/tree/master/3433-count-mentions-per-user) |
 | [3531-count-covered-buildings](https://github.com/sarveshh31/DSA/tree/master/3531-count-covered-buildings) |
 ## Tree
