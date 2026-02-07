@@ -22,12 +22,9 @@ class Solution {
                 tmax = num;
             }
         }
-
         if(tmax == null){
             return max;
         }
-        else{
-            return tmax;
-        }
+        return tmax;
     }
 }
