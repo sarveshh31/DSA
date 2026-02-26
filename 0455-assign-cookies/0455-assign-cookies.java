@@ -5,22 +5,17 @@ class Solution {
 
         Arrays.sort(g);
         Arrays.sort(s);
-
-        if(n == 0 || m == 0){
-            return 0;
-        }
         
-        else{
-            int l = 0;
-            int r = 0;
+        int l = 0;
+        int r = 0;
 
-            while(l<m && r<n){
-                if(s[l] >= g[r]){
-                    r+=1;
-                }
-                l+=1;
+        while(l<m && r<n){
+            if(s[l] >= g[r]){
+                r+=1;
             }
-            return r;
-        }  
+            l+=1;
+        }
+
+        return r;
     }
 }
