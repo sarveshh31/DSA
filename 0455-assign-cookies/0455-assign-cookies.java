@@ -3,19 +3,18 @@ class Solution {
         int n = g.length;
         int m = s.length;
 
-        Arrays.sort(g);
         Arrays.sort(s);
-        
+        Arrays.sort(g);
+
         int l = 0;
         int r = 0;
 
         while(l<m && r<n){
-            if(s[l] >= g[r]){
+            if(s[l]>=g[r]){
                 r+=1;
             }
             l+=1;
         }
-
         return r;
     }
 }
