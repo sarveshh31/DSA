@@ -6,7 +6,7 @@
 	<li>A single period <code>&#39;.&#39;</code> represents the current directory.</li>
 	<li>A double period <code>&#39;..&#39;</code> represents the previous/parent directory.</li>
 	<li>Multiple consecutive slashes such as <code>&#39;//&#39;</code> and <code>&#39;///&#39;</code> are treated as a single slash <code>&#39;/&#39;</code>.</li>
-	<li>Any sequence of periods that does <strong>not match</strong> the rules above should be treated as a <strong>valid directory or</strong> <strong>file </strong><strong>name</strong>. For example, <code>&#39;...&#39; </code>and <code>&#39;....&#39;</code> are valid directory or file names.</li>
+	<li>Any sequences of periods that does <strong>not match</strong> the rules above should be treated as a <strong>valid directory or</strong> <strong>file </strong><strong>name</strong>. For example, <code>&#39;...&#39; </code>and <code>&#39;....&#39;</code> are valid directory or file names.</li>
 </ul>
 
 <p>The simplified canonical path should follow these <em>rules</em>:</p>
