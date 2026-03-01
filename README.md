@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/sarveshh31/DSA/tree/master/0067-add-binary) |
+| [0071-simplify-path](https://github.com/sarveshh31/DSA/tree/master/0071-simplify-path) |
 | [0474-ones-and-zeroes](https://github.com/sarveshh31/DSA/tree/master/0474-ones-and-zeroes) |
 | [0696-count-binary-substrings](https://github.com/sarveshh31/DSA/tree/master/0696-count-binary-substrings) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/sarveshh31/DSA/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0071-simplify-path](https://github.com/sarveshh31/DSA/tree/master/0071-simplify-path) |
 | [0085-maximal-rectangle](https://github.com/sarveshh31/DSA/tree/master/0085-maximal-rectangle) |
 | [3834-minimum-operations-to-convert-all-elements-to-zero](https://github.com/sarveshh31/DSA/tree/master/3834-minimum-operations-to-convert-all-elements-to-zero) |
 ## Monotonic Stack
