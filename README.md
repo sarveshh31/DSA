@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3433-count-mentions-per-user](https://github.com/sarveshh31/DSA/tree/master/3433-count-mentions-per-user) |
 | [3453-separate-squares-i](https://github.com/sarveshh31/DSA/tree/master/3453-separate-squares-i) |
 | [3454-separate-squares-ii](https://github.com/sarveshh31/DSA/tree/master/3454-separate-squares-ii) |
+| [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/sarveshh31/DSA/tree/master/3494-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3501-delete-nodes-from-linked-list-present-in-array](https://github.com/sarveshh31/DSA/tree/master/3501-delete-nodes-from-linked-list-present-in-array) |
 | [3531-count-covered-buildings](https://github.com/sarveshh31/DSA/tree/master/3531-count-covered-buildings) |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/sarveshh31/DSA/tree/master/3573-best-time-to-buy-and-sell-stock-v) |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/sarveshh31/DSA/tree/master/2059-unique-length-3-palindromic-subsequences) |
 | [2618-maximize-the-minimum-powered-city](https://github.com/sarveshh31/DSA/tree/master/2618-maximize-the-minimum-powered-city) |
 | [2625-increment-submatrices-by-one](https://github.com/sarveshh31/DSA/tree/master/2625-increment-submatrices-by-one) |
+| [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/sarveshh31/DSA/tree/master/3494-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3719-longest-balanced-subarray-i](https://github.com/sarveshh31/DSA/tree/master/3719-longest-balanced-subarray-i) |
 ## Bit Manipulation
 |  |
@@ -246,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2288-count-operations-to-obtain-zero](https://github.com/sarveshh31/DSA/tree/master/2288-count-operations-to-obtain-zero) |
 | [2402-meeting-rooms-iii](https://github.com/sarveshh31/DSA/tree/master/2402-meeting-rooms-iii) |
 | [3433-count-mentions-per-user](https://github.com/sarveshh31/DSA/tree/master/3433-count-mentions-per-user) |
+| [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/sarveshh31/DSA/tree/master/3494-find-the-minimum-amount-of-time-to-brew-potions) |
 ## Stack
 |  |
 | ------- |
