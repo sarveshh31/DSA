@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2943-maximize-area-of-square-hole-in-grid](https://github.com/sarveshh31/DSA/tree/master/2943-maximize-area-of-square-hole-in-grid) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/sarveshh31/DSA/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3047-find-the-largest-area-of-square-inside-two-rectangles](https://github.com/sarveshh31/DSA/tree/master/3047-find-the-largest-area-of-square-inside-two-rectangles) |
+| [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/sarveshh31/DSA/tree/master/3147-taking-maximum-energy-from-the-mystic-dungeon) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/sarveshh31/DSA/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/sarveshh31/DSA/tree/master/3201-find-the-maximum-length-of-valid-subsequence-i) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/sarveshh31/DSA/tree/master/3314-construct-the-minimum-bitwise-array-i) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-minimum-one-bit-operations-to-make-integers-zero](https://github.com/sarveshh31/DSA/tree/master/1732-minimum-one-bit-operations-to-make-integers-zero) |
 | [2054-two-best-non-overlapping-events](https://github.com/sarveshh31/DSA/tree/master/2054-two-best-non-overlapping-events) |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/sarveshh31/DSA/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
+| [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/sarveshh31/DSA/tree/master/3147-taking-maximum-energy-from-the-mystic-dungeon) |
 | [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/sarveshh31/DSA/tree/master/3201-find-the-maximum-length-of-valid-subsequence-i) |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/sarveshh31/DSA/tree/master/3573-best-time-to-buy-and-sell-stock-v) |
 | [3651-minimum-cost-path-with-teleportations](https://github.com/sarveshh31/DSA/tree/master/3651-minimum-cost-path-with-teleportations) |
@@ -216,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/sarveshh31/DSA/tree/master/2059-unique-length-3-palindromic-subsequences) |
 | [2618-maximize-the-minimum-powered-city](https://github.com/sarveshh31/DSA/tree/master/2618-maximize-the-minimum-powered-city) |
 | [2625-increment-submatrices-by-one](https://github.com/sarveshh31/DSA/tree/master/2625-increment-submatrices-by-one) |
+| [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/sarveshh31/DSA/tree/master/3147-taking-maximum-energy-from-the-mystic-dungeon) |
 | [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/sarveshh31/DSA/tree/master/3494-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3719-longest-balanced-subarray-i](https://github.com/sarveshh31/DSA/tree/master/3719-longest-balanced-subarray-i) |
 ## Bit Manipulation
