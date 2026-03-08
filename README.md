@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/sarveshh31/DSA/tree/master/3494-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3501-delete-nodes-from-linked-list-present-in-array](https://github.com/sarveshh31/DSA/tree/master/3501-delete-nodes-from-linked-list-present-in-array) |
 | [3531-count-covered-buildings](https://github.com/sarveshh31/DSA/tree/master/3531-count-covered-buildings) |
+| [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/sarveshh31/DSA/tree/master/3539-find-sum-of-array-product-of-magical-sequences) |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/sarveshh31/DSA/tree/master/3573-best-time-to-buy-and-sell-stock-v) |
 | [3581-the-two-sneaky-numbers-of-digitville](https://github.com/sarveshh31/DSA/tree/master/3581-the-two-sneaky-numbers-of-digitville) |
 | [3592-find-x-sum-of-all-k-long-subarrays-ii](https://github.com/sarveshh31/DSA/tree/master/3592-find-x-sum-of-all-k-long-subarrays-ii) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3047-find-the-largest-area-of-square-inside-two-rectangles](https://github.com/sarveshh31/DSA/tree/master/3047-find-the-largest-area-of-square-inside-two-rectangles) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/sarveshh31/DSA/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3433-count-mentions-per-user](https://github.com/sarveshh31/DSA/tree/master/3433-count-mentions-per-user) |
+| [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/sarveshh31/DSA/tree/master/3539-find-sum-of-array-product-of-magical-sequences) |
 | [3581-the-two-sneaky-numbers-of-digitville](https://github.com/sarveshh31/DSA/tree/master/3581-the-two-sneaky-numbers-of-digitville) |
 | [3625-count-number-of-trapezoids-ii](https://github.com/sarveshh31/DSA/tree/master/3625-count-number-of-trapezoids-ii) |
 ## Two Pointers
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/sarveshh31/DSA/tree/master/3147-taking-maximum-energy-from-the-mystic-dungeon) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/sarveshh31/DSA/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/sarveshh31/DSA/tree/master/3201-find-the-maximum-length-of-valid-subsequence-i) |
+| [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/sarveshh31/DSA/tree/master/3539-find-sum-of-array-product-of-magical-sequences) |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/sarveshh31/DSA/tree/master/3573-best-time-to-buy-and-sell-stock-v) |
 | [3651-minimum-cost-path-with-teleportations](https://github.com/sarveshh31/DSA/tree/master/3651-minimum-cost-path-with-teleportations) |
 ## Greedy
@@ -250,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-minimum-one-bit-operations-to-make-integers-zero](https://github.com/sarveshh31/DSA/tree/master/1732-minimum-one-bit-operations-to-make-integers-zero) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/sarveshh31/DSA/tree/master/2059-unique-length-3-palindromic-subsequences) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/sarveshh31/DSA/tree/master/3314-construct-the-minimum-bitwise-array-i) |
+| [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/sarveshh31/DSA/tree/master/3539-find-sum-of-array-product-of-magical-sequences) |
 ## Memoization
 |  |
 | ------- |
@@ -374,4 +378,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/sarveshh31/DSA/tree/master/1545-find-kth-bit-in-nth-binary-string) |
+## Combinatorics
+|  |
+| ------- |
+| [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/sarveshh31/DSA/tree/master/3539-find-sum-of-array-product-of-magical-sequences) |
+## Bitmask
+|  |
+| ------- |
+| [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/sarveshh31/DSA/tree/master/3539-find-sum-of-array-product-of-magical-sequences) |
 <!---LeetCode Topics End-->
