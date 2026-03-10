@@ -168,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/sarveshh31/DSA/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 | [2054-two-best-non-overlapping-events](https://github.com/sarveshh31/DSA/tree/master/2054-two-best-non-overlapping-events) |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/sarveshh31/DSA/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
+| [3130-find-all-possible-stable-binary-arrays-ii](https://github.com/sarveshh31/DSA/tree/master/3130-find-all-possible-stable-binary-arrays-ii) |
 | [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/sarveshh31/DSA/tree/master/3147-taking-maximum-energy-from-the-mystic-dungeon) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/sarveshh31/DSA/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3201-find-the-maximum-length-of-valid-subsequence-i](https://github.com/sarveshh31/DSA/tree/master/3201-find-the-maximum-length-of-valid-subsequence-i) |
@@ -240,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/sarveshh31/DSA/tree/master/2059-unique-length-3-palindromic-subsequences) |
 | [2618-maximize-the-minimum-powered-city](https://github.com/sarveshh31/DSA/tree/master/2618-maximize-the-minimum-powered-city) |
 | [2625-increment-submatrices-by-one](https://github.com/sarveshh31/DSA/tree/master/2625-increment-submatrices-by-one) |
+| [3130-find-all-possible-stable-binary-arrays-ii](https://github.com/sarveshh31/DSA/tree/master/3130-find-all-possible-stable-binary-arrays-ii) |
 | [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/sarveshh31/DSA/tree/master/3147-taking-maximum-energy-from-the-mystic-dungeon) |
 | [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/sarveshh31/DSA/tree/master/3494-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3719-longest-balanced-subarray-i](https://github.com/sarveshh31/DSA/tree/master/3719-longest-balanced-subarray-i) |
