@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1980-find-unique-binary-string](https://github.com/sarveshh31/DSA/tree/master/1980-find-unique-binary-string) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/sarveshh31/DSA/tree/master/2059-unique-length-3-palindromic-subsequences) |
 | [2211-count-collisions-on-a-road](https://github.com/sarveshh31/DSA/tree/master/2211-count-collisions-on-a-road) |
+| [3003-maximize-the-number-of-partitions-after-operations](https://github.com/sarveshh31/DSA/tree/master/3003-maximize-the-number-of-partitions-after-operations) |
 | [3479-count-the-number-of-substrings-with-dominant-ones](https://github.com/sarveshh31/DSA/tree/master/3479-count-the-number-of-substrings-with-dominant-ones) |
 | [3493-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/sarveshh31/DSA/tree/master/3493-maximum-number-of-operations-to-move-ones-to-the-end) |
 ## Dynamic Programming
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/sarveshh31/DSA/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 | [2054-two-best-non-overlapping-events](https://github.com/sarveshh31/DSA/tree/master/2054-two-best-non-overlapping-events) |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/sarveshh31/DSA/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
+| [3003-maximize-the-number-of-partitions-after-operations](https://github.com/sarveshh31/DSA/tree/master/3003-maximize-the-number-of-partitions-after-operations) |
 | [3130-find-all-possible-stable-binary-arrays-ii](https://github.com/sarveshh31/DSA/tree/master/3130-find-all-possible-stable-binary-arrays-ii) |
 | [3147-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/sarveshh31/DSA/tree/master/3147-taking-maximum-energy-from-the-mystic-dungeon) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/sarveshh31/DSA/tree/master/3186-maximum-total-damage-with-spell-casting) |
@@ -261,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/sarveshh31/DSA/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
 | [1732-minimum-one-bit-operations-to-make-integers-zero](https://github.com/sarveshh31/DSA/tree/master/1732-minimum-one-bit-operations-to-make-integers-zero) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/sarveshh31/DSA/tree/master/2059-unique-length-3-palindromic-subsequences) |
+| [3003-maximize-the-number-of-partitions-after-operations](https://github.com/sarveshh31/DSA/tree/master/3003-maximize-the-number-of-partitions-after-operations) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/sarveshh31/DSA/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 | [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/sarveshh31/DSA/tree/master/3539-find-sum-of-array-product-of-magical-sequences) |
 ## Memoization
@@ -394,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bitmask
 |  |
 | ------- |
+| [3003-maximize-the-number-of-partitions-after-operations](https://github.com/sarveshh31/DSA/tree/master/3003-maximize-the-number-of-partitions-after-operations) |
 | [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/sarveshh31/DSA/tree/master/3539-find-sum-of-array-product-of-magical-sequences) |
 ## Union-Find
 |  |
