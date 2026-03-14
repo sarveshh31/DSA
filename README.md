@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/sarveshh31/DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/sarveshh31/DSA/tree/master/0025-reverse-nodes-in-k-group) |
 | [3501-delete-nodes-from-linked-list-present-in-array](https://github.com/sarveshh31/DSA/tree/master/3501-delete-nodes-from-linked-list-present-in-array) |
 ## String
@@ -219,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/sarveshh31/DSA/tree/master/0023-merge-k-sorted-lists) |
 | [2054-two-best-non-overlapping-events](https://github.com/sarveshh31/DSA/tree/master/2054-two-best-non-overlapping-events) |
 | [2402-meeting-rooms-iii](https://github.com/sarveshh31/DSA/tree/master/2402-meeting-rooms-iii) |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/sarveshh31/DSA/tree/master/3296-minimum-number-of-seconds-to-make-mountain-height-zero) |
@@ -394,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/sarveshh31/DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0190-reverse-bits](https://github.com/sarveshh31/DSA/tree/master/0190-reverse-bits) |
 | [0761-special-binary-string](https://github.com/sarveshh31/DSA/tree/master/0761-special-binary-string) |
 | [1382-balance-a-binary-search-tree](https://github.com/sarveshh31/DSA/tree/master/1382-balance-a-binary-search-tree) |
@@ -439,4 +442,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2043-simple-bank-system](https://github.com/sarveshh31/DSA/tree/master/2043-simple-bank-system) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/sarveshh31/DSA/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
