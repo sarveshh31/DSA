@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/sarveshh31/DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0032-longest-valid-parentheses](https://github.com/sarveshh31/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/sarveshh31/DSA/tree/master/0044-wildcard-matching) |
 | [0067-add-binary](https://github.com/sarveshh31/DSA/tree/master/0067-add-binary) |
 | [0071-simplify-path](https://github.com/sarveshh31/DSA/tree/master/0071-simplify-path) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/sarveshh31/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/sarveshh31/DSA/tree/master/0044-wildcard-matching) |
 | [0070-climbing-stairs](https://github.com/sarveshh31/DSA/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/sarveshh31/DSA/tree/master/0085-maximal-rectangle) |
@@ -311,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/sarveshh31/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/sarveshh31/DSA/tree/master/0071-simplify-path) |
 | [0085-maximal-rectangle](https://github.com/sarveshh31/DSA/tree/master/0085-maximal-rectangle) |
 | [2211-count-collisions-on-a-road](https://github.com/sarveshh31/DSA/tree/master/2211-count-collisions-on-a-road) |
