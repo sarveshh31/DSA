@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/sarveshh31/DSA/tree/master/0051-n-queens) |
 | [0066-plus-one](https://github.com/sarveshh31/DSA/tree/master/0066-plus-one) |
 | [0085-maximal-rectangle](https://github.com/sarveshh31/DSA/tree/master/0085-maximal-rectangle) |
+| [0149-max-points-on-a-line](https://github.com/sarveshh31/DSA/tree/master/0149-max-points-on-a-line) |
 | [0189-rotate-array](https://github.com/sarveshh31/DSA/tree/master/0189-rotate-array) |
 | [0414-third-maximum-number](https://github.com/sarveshh31/DSA/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/sarveshh31/DSA/tree/master/0455-assign-cookies) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/sarveshh31/DSA/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/sarveshh31/DSA/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/sarveshh31/DSA/tree/master/0070-climbing-stairs) |
+| [0149-max-points-on-a-line](https://github.com/sarveshh31/DSA/tree/master/0149-max-points-on-a-line) |
 | [0189-rotate-array](https://github.com/sarveshh31/DSA/tree/master/0189-rotate-array) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/sarveshh31/DSA/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0840-magic-squares-in-grid](https://github.com/sarveshh31/DSA/tree/master/0840-magic-squares-in-grid) |
@@ -120,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/sarveshh31/DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0149-max-points-on-a-line](https://github.com/sarveshh31/DSA/tree/master/0149-max-points-on-a-line) |
 | [0840-magic-squares-in-grid](https://github.com/sarveshh31/DSA/tree/master/0840-magic-squares-in-grid) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/sarveshh31/DSA/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/sarveshh31/DSA/tree/master/0961-n-repeated-element-in-size-2n-array) |
@@ -391,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Geometry
 |  |
 | ------- |
+| [0149-max-points-on-a-line](https://github.com/sarveshh31/DSA/tree/master/0149-max-points-on-a-line) |
 | [1266-minimum-time-visiting-all-points](https://github.com/sarveshh31/DSA/tree/master/1266-minimum-time-visiting-all-points) |
 | [3047-find-the-largest-area-of-square-inside-two-rectangles](https://github.com/sarveshh31/DSA/tree/master/3047-find-the-largest-area-of-square-inside-two-rectangles) |
 | [3625-count-number-of-trapezoids-ii](https://github.com/sarveshh31/DSA/tree/master/3625-count-number-of-trapezoids-ii) |
