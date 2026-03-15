@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/sarveshh31/DSA/tree/master/0085-maximal-rectangle) |
 | [0149-max-points-on-a-line](https://github.com/sarveshh31/DSA/tree/master/0149-max-points-on-a-line) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/sarveshh31/DSA/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0174-dungeon-game](https://github.com/sarveshh31/DSA/tree/master/0174-dungeon-game) |
 | [0189-rotate-array](https://github.com/sarveshh31/DSA/tree/master/0189-rotate-array) |
 | [0414-third-maximum-number](https://github.com/sarveshh31/DSA/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/sarveshh31/DSA/tree/master/0455-assign-cookies) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/sarveshh31/DSA/tree/master/0044-wildcard-matching) |
 | [0070-climbing-stairs](https://github.com/sarveshh31/DSA/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/sarveshh31/DSA/tree/master/0085-maximal-rectangle) |
+| [0174-dungeon-game](https://github.com/sarveshh31/DSA/tree/master/0174-dungeon-game) |
 | [0474-ones-and-zeroes](https://github.com/sarveshh31/DSA/tree/master/0474-ones-and-zeroes) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/sarveshh31/DSA/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/sarveshh31/DSA/tree/master/1262-greatest-sum-divisible-by-three) |
@@ -346,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/sarveshh31/DSA/tree/master/0085-maximal-rectangle) |
+| [0174-dungeon-game](https://github.com/sarveshh31/DSA/tree/master/0174-dungeon-game) |
 | [0840-magic-squares-in-grid](https://github.com/sarveshh31/DSA/tree/master/0840-magic-squares-in-grid) |
 | [1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold](https://github.com/sarveshh31/DSA/tree/master/1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/sarveshh31/DSA/tree/master/1582-special-positions-in-a-binary-matrix) |
