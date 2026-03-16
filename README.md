@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/sarveshh31/DSA/tree/master/0070-climbing-stairs) |
 | [0149-max-points-on-a-line](https://github.com/sarveshh31/DSA/tree/master/0149-max-points-on-a-line) |
 | [0189-rotate-array](https://github.com/sarveshh31/DSA/tree/master/0189-rotate-array) |
+| [0282-expression-add-operators](https://github.com/sarveshh31/DSA/tree/master/0282-expression-add-operators) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/sarveshh31/DSA/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0840-magic-squares-in-grid](https://github.com/sarveshh31/DSA/tree/master/0840-magic-squares-in-grid) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/sarveshh31/DSA/tree/master/1015-smallest-integer-divisible-by-k) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/sarveshh31/DSA/tree/master/0044-wildcard-matching) |
 | [0067-add-binary](https://github.com/sarveshh31/DSA/tree/master/0067-add-binary) |
 | [0071-simplify-path](https://github.com/sarveshh31/DSA/tree/master/0071-simplify-path) |
+| [0282-expression-add-operators](https://github.com/sarveshh31/DSA/tree/master/0282-expression-add-operators) |
 | [0474-ones-and-zeroes](https://github.com/sarveshh31/DSA/tree/master/0474-ones-and-zeroes) |
 | [0696-count-binary-substrings](https://github.com/sarveshh31/DSA/tree/master/0696-count-binary-substrings) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/sarveshh31/DSA/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
@@ -436,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0051-n-queens](https://github.com/sarveshh31/DSA/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/sarveshh31/DSA/tree/master/0052-n-queens-ii) |
+| [0282-expression-add-operators](https://github.com/sarveshh31/DSA/tree/master/0282-expression-add-operators) |
 | [0401-binary-watch](https://github.com/sarveshh31/DSA/tree/master/0401-binary-watch) |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/sarveshh31/DSA/tree/master/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
 | [1980-find-unique-binary-string](https://github.com/sarveshh31/DSA/tree/master/1980-find-unique-binary-string) |
