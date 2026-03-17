@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/sarveshh31/DSA/tree/master/0070-climbing-stairs) |
 | [0149-max-points-on-a-line](https://github.com/sarveshh31/DSA/tree/master/0149-max-points-on-a-line) |
 | [0189-rotate-array](https://github.com/sarveshh31/DSA/tree/master/0189-rotate-array) |
+| [0233-number-of-digit-one](https://github.com/sarveshh31/DSA/tree/master/0233-number-of-digit-one) |
 | [0282-expression-add-operators](https://github.com/sarveshh31/DSA/tree/master/0282-expression-add-operators) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/sarveshh31/DSA/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0840-magic-squares-in-grid](https://github.com/sarveshh31/DSA/tree/master/0840-magic-squares-in-grid) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/sarveshh31/DSA/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/sarveshh31/DSA/tree/master/0085-maximal-rectangle) |
 | [0174-dungeon-game](https://github.com/sarveshh31/DSA/tree/master/0174-dungeon-game) |
+| [0233-number-of-digit-one](https://github.com/sarveshh31/DSA/tree/master/0233-number-of-digit-one) |
 | [0474-ones-and-zeroes](https://github.com/sarveshh31/DSA/tree/master/0474-ones-and-zeroes) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/sarveshh31/DSA/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/sarveshh31/DSA/tree/master/1262-greatest-sum-divisible-by-three) |
@@ -453,6 +455,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/sarveshh31/DSA/tree/master/0010-regular-expression-matching) |
 | [0025-reverse-nodes-in-k-group](https://github.com/sarveshh31/DSA/tree/master/0025-reverse-nodes-in-k-group) |
 | [0044-wildcard-matching](https://github.com/sarveshh31/DSA/tree/master/0044-wildcard-matching) |
+| [0233-number-of-digit-one](https://github.com/sarveshh31/DSA/tree/master/0233-number-of-digit-one) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/sarveshh31/DSA/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 ## Combinatorics
 |  |
