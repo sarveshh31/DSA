@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/sarveshh31/DSA/tree/master/0189-rotate-array) |
+| [0295-find-median-from-data-stream](https://github.com/sarveshh31/DSA/tree/master/0295-find-median-from-data-stream) |
 | [0455-assign-cookies](https://github.com/sarveshh31/DSA/tree/master/0455-assign-cookies) |
 | [0696-count-binary-substrings](https://github.com/sarveshh31/DSA/tree/master/0696-count-binary-substrings) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/sarveshh31/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/sarveshh31/DSA/tree/master/0023-merge-k-sorted-lists) |
+| [0295-find-median-from-data-stream](https://github.com/sarveshh31/DSA/tree/master/0295-find-median-from-data-stream) |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/sarveshh31/DSA/tree/master/1878-get-biggest-three-rhombus-sums-in-a-grid) |
 | [2054-two-best-non-overlapping-events](https://github.com/sarveshh31/DSA/tree/master/2054-two-best-non-overlapping-events) |
 | [2402-meeting-rooms-iii](https://github.com/sarveshh31/DSA/tree/master/2402-meeting-rooms-iii) |
@@ -391,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/sarveshh31/DSA/tree/master/0295-find-median-from-data-stream) |
 | [0414-third-maximum-number](https://github.com/sarveshh31/DSA/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/sarveshh31/DSA/tree/master/0455-assign-cookies) |
 | [0759-set-intersection-size-at-least-two](https://github.com/sarveshh31/DSA/tree/master/0759-set-intersection-size-at-least-two) |
@@ -496,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0284-peeking-iterator](https://github.com/sarveshh31/DSA/tree/master/0284-peeking-iterator) |
+| [0295-find-median-from-data-stream](https://github.com/sarveshh31/DSA/tree/master/0295-find-median-from-data-stream) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/sarveshh31/DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1622-fancy-sequence](https://github.com/sarveshh31/DSA/tree/master/1622-fancy-sequence) |
 | [2043-simple-bank-system](https://github.com/sarveshh31/DSA/tree/master/2043-simple-bank-system) |
@@ -507,4 +511,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0284-peeking-iterator](https://github.com/sarveshh31/DSA/tree/master/0284-peeking-iterator) |
+## Data Stream
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/sarveshh31/DSA/tree/master/0295-find-median-from-data-stream) |
 <!---LeetCode Topics End-->
