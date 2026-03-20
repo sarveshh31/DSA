@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/sarveshh31/DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0330-patching-array](https://github.com/sarveshh31/DSA/tree/master/0330-patching-array) |
 | [0334-increasing-triplet-subsequence](https://github.com/sarveshh31/DSA/tree/master/0334-increasing-triplet-subsequence) |
+| [0335-self-crossing](https://github.com/sarveshh31/DSA/tree/master/0335-self-crossing) |
 | [0391-perfect-rectangle](https://github.com/sarveshh31/DSA/tree/master/0391-perfect-rectangle) |
 | [0414-third-maximum-number](https://github.com/sarveshh31/DSA/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/sarveshh31/DSA/tree/master/0455-assign-cookies) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/sarveshh31/DSA/tree/master/0189-rotate-array) |
 | [0233-number-of-digit-one](https://github.com/sarveshh31/DSA/tree/master/0233-number-of-digit-one) |
 | [0282-expression-add-operators](https://github.com/sarveshh31/DSA/tree/master/0282-expression-add-operators) |
+| [0335-self-crossing](https://github.com/sarveshh31/DSA/tree/master/0335-self-crossing) |
 | [0391-perfect-rectangle](https://github.com/sarveshh31/DSA/tree/master/0391-perfect-rectangle) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/sarveshh31/DSA/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0840-magic-squares-in-grid](https://github.com/sarveshh31/DSA/tree/master/0840-magic-squares-in-grid) |
@@ -451,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/sarveshh31/DSA/tree/master/0149-max-points-on-a-line) |
+| [0335-self-crossing](https://github.com/sarveshh31/DSA/tree/master/0335-self-crossing) |
 | [0391-perfect-rectangle](https://github.com/sarveshh31/DSA/tree/master/0391-perfect-rectangle) |
 | [1266-minimum-time-visiting-all-points](https://github.com/sarveshh31/DSA/tree/master/1266-minimum-time-visiting-all-points) |
 | [3047-find-the-largest-area-of-square-inside-two-rectangles](https://github.com/sarveshh31/DSA/tree/master/3047-find-the-largest-area-of-square-inside-two-rectangles) |
