@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0327-count-of-range-sum](https://github.com/sarveshh31/DSA/tree/master/0327-count-of-range-sum) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/sarveshh31/DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0330-patching-array](https://github.com/sarveshh31/DSA/tree/master/0330-patching-array) |
+| [0334-increasing-triplet-subsequence](https://github.com/sarveshh31/DSA/tree/master/0334-increasing-triplet-subsequence) |
 | [0391-perfect-rectangle](https://github.com/sarveshh31/DSA/tree/master/0391-perfect-rectangle) |
 | [0414-third-maximum-number](https://github.com/sarveshh31/DSA/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/sarveshh31/DSA/tree/master/0455-assign-cookies) |
@@ -235,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0044-wildcard-matching](https://github.com/sarveshh31/DSA/tree/master/0044-wildcard-matching) |
 | [0330-patching-array](https://github.com/sarveshh31/DSA/tree/master/0330-patching-array) |
+| [0334-increasing-triplet-subsequence](https://github.com/sarveshh31/DSA/tree/master/0334-increasing-triplet-subsequence) |
 | [0455-assign-cookies](https://github.com/sarveshh31/DSA/tree/master/0455-assign-cookies) |
 | [0759-set-intersection-size-at-least-two](https://github.com/sarveshh31/DSA/tree/master/0759-set-intersection-size-at-least-two) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/sarveshh31/DSA/tree/master/1262-greatest-sum-divisible-by-three) |
