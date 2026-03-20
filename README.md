@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0330-patching-array](https://github.com/sarveshh31/DSA/tree/master/0330-patching-array) |
 | [0334-increasing-triplet-subsequence](https://github.com/sarveshh31/DSA/tree/master/0334-increasing-triplet-subsequence) |
 | [0335-self-crossing](https://github.com/sarveshh31/DSA/tree/master/0335-self-crossing) |
+| [0336-palindrome-pairs](https://github.com/sarveshh31/DSA/tree/master/0336-palindrome-pairs) |
 | [0391-perfect-rectangle](https://github.com/sarveshh31/DSA/tree/master/0391-perfect-rectangle) |
 | [0414-third-maximum-number](https://github.com/sarveshh31/DSA/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/sarveshh31/DSA/tree/master/0455-assign-cookies) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/sarveshh31/DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0149-max-points-on-a-line](https://github.com/sarveshh31/DSA/tree/master/0149-max-points-on-a-line) |
+| [0336-palindrome-pairs](https://github.com/sarveshh31/DSA/tree/master/0336-palindrome-pairs) |
 | [0391-perfect-rectangle](https://github.com/sarveshh31/DSA/tree/master/0391-perfect-rectangle) |
 | [0840-magic-squares-in-grid](https://github.com/sarveshh31/DSA/tree/master/0840-magic-squares-in-grid) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/sarveshh31/DSA/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0282-expression-add-operators](https://github.com/sarveshh31/DSA/tree/master/0282-expression-add-operators) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/sarveshh31/DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/sarveshh31/DSA/tree/master/0301-remove-invalid-parentheses) |
+| [0336-palindrome-pairs](https://github.com/sarveshh31/DSA/tree/master/0336-palindrome-pairs) |
 | [0474-ones-and-zeroes](https://github.com/sarveshh31/DSA/tree/master/0474-ones-and-zeroes) |
 | [0696-count-binary-substrings](https://github.com/sarveshh31/DSA/tree/master/0696-count-binary-substrings) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/sarveshh31/DSA/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
@@ -555,4 +558,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0391-perfect-rectangle](https://github.com/sarveshh31/DSA/tree/master/0391-perfect-rectangle) |
+## Trie
+|  |
+| ------- |
+| [0336-palindrome-pairs](https://github.com/sarveshh31/DSA/tree/master/0336-palindrome-pairs) |
 <!---LeetCode Topics End-->
