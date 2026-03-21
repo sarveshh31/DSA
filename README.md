@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/sarveshh31/DSA/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0174-dungeon-game](https://github.com/sarveshh31/DSA/tree/master/0174-dungeon-game) |
 | [0189-rotate-array](https://github.com/sarveshh31/DSA/tree/master/0189-rotate-array) |
+| [0212-word-search-ii](https://github.com/sarveshh31/DSA/tree/master/0212-word-search-ii) |
 | [0284-peeking-iterator](https://github.com/sarveshh31/DSA/tree/master/0284-peeking-iterator) |
 | [0327-count-of-range-sum](https://github.com/sarveshh31/DSA/tree/master/0327-count-of-range-sum) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/sarveshh31/DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/sarveshh31/DSA/tree/master/0044-wildcard-matching) |
 | [0067-add-binary](https://github.com/sarveshh31/DSA/tree/master/0067-add-binary) |
 | [0071-simplify-path](https://github.com/sarveshh31/DSA/tree/master/0071-simplify-path) |
+| [0212-word-search-ii](https://github.com/sarveshh31/DSA/tree/master/0212-word-search-ii) |
 | [0282-expression-add-operators](https://github.com/sarveshh31/DSA/tree/master/0282-expression-add-operators) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/sarveshh31/DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/sarveshh31/DSA/tree/master/0301-remove-invalid-parentheses) |
@@ -399,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0085-maximal-rectangle](https://github.com/sarveshh31/DSA/tree/master/0085-maximal-rectangle) |
 | [0174-dungeon-game](https://github.com/sarveshh31/DSA/tree/master/0174-dungeon-game) |
+| [0212-word-search-ii](https://github.com/sarveshh31/DSA/tree/master/0212-word-search-ii) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/sarveshh31/DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0840-magic-squares-in-grid](https://github.com/sarveshh31/DSA/tree/master/0840-magic-squares-in-grid) |
 | [1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold](https://github.com/sarveshh31/DSA/tree/master/1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold) |
@@ -499,6 +502,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0051-n-queens](https://github.com/sarveshh31/DSA/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/sarveshh31/DSA/tree/master/0052-n-queens-ii) |
+| [0212-word-search-ii](https://github.com/sarveshh31/DSA/tree/master/0212-word-search-ii) |
 | [0282-expression-add-operators](https://github.com/sarveshh31/DSA/tree/master/0282-expression-add-operators) |
 | [0301-remove-invalid-parentheses](https://github.com/sarveshh31/DSA/tree/master/0301-remove-invalid-parentheses) |
 | [0401-binary-watch](https://github.com/sarveshh31/DSA/tree/master/0401-binary-watch) |
@@ -570,5 +574,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Trie
 |  |
 | ------- |
+| [0212-word-search-ii](https://github.com/sarveshh31/DSA/tree/master/0212-word-search-ii) |
 | [0336-palindrome-pairs](https://github.com/sarveshh31/DSA/tree/master/0336-palindrome-pairs) |
 <!---LeetCode Topics End-->
