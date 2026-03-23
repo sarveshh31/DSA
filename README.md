@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0174-dungeon-game](https://github.com/sarveshh31/DSA/tree/master/0174-dungeon-game) |
 | [0189-rotate-array](https://github.com/sarveshh31/DSA/tree/master/0189-rotate-array) |
 | [0212-word-search-ii](https://github.com/sarveshh31/DSA/tree/master/0212-word-search-ii) |
+| [0218-the-skyline-problem](https://github.com/sarveshh31/DSA/tree/master/0218-the-skyline-problem) |
 | [0284-peeking-iterator](https://github.com/sarveshh31/DSA/tree/master/0284-peeking-iterator) |
 | [0312-burst-balloons](https://github.com/sarveshh31/DSA/tree/master/0312-burst-balloons) |
 | [0327-count-of-range-sum](https://github.com/sarveshh31/DSA/tree/master/0327-count-of-range-sum) |
@@ -284,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/sarveshh31/DSA/tree/master/0023-merge-k-sorted-lists) |
+| [0218-the-skyline-problem](https://github.com/sarveshh31/DSA/tree/master/0218-the-skyline-problem) |
 | [0295-find-median-from-data-stream](https://github.com/sarveshh31/DSA/tree/master/0295-find-median-from-data-stream) |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/sarveshh31/DSA/tree/master/1878-get-biggest-three-rhombus-sums-in-a-grid) |
 | [2054-two-best-non-overlapping-events](https://github.com/sarveshh31/DSA/tree/master/2054-two-best-non-overlapping-events) |
@@ -323,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Ordered Set
 |  |
 | ------- |
+| [0218-the-skyline-problem](https://github.com/sarveshh31/DSA/tree/master/0218-the-skyline-problem) |
 | [0327-count-of-range-sum](https://github.com/sarveshh31/DSA/tree/master/0327-count-of-range-sum) |
 | [3863-power-grid-maintenance](https://github.com/sarveshh31/DSA/tree/master/3863-power-grid-maintenance) |
 ## Queue
@@ -439,6 +442,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0218-the-skyline-problem](https://github.com/sarveshh31/DSA/tree/master/0218-the-skyline-problem) |
 | [0295-find-median-from-data-stream](https://github.com/sarveshh31/DSA/tree/master/0295-find-median-from-data-stream) |
 | [0414-third-maximum-number](https://github.com/sarveshh31/DSA/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/sarveshh31/DSA/tree/master/0455-assign-cookies) |
@@ -488,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Segment Tree
 |  |
 | ------- |
+| [0218-the-skyline-problem](https://github.com/sarveshh31/DSA/tree/master/0218-the-skyline-problem) |
 | [0327-count-of-range-sum](https://github.com/sarveshh31/DSA/tree/master/0327-count-of-range-sum) |
 | [1622-fancy-sequence](https://github.com/sarveshh31/DSA/tree/master/1622-fancy-sequence) |
 | [3454-separate-squares-ii](https://github.com/sarveshh31/DSA/tree/master/3454-separate-squares-ii) |
@@ -501,6 +506,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/sarveshh31/DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0190-reverse-bits](https://github.com/sarveshh31/DSA/tree/master/0190-reverse-bits) |
+| [0218-the-skyline-problem](https://github.com/sarveshh31/DSA/tree/master/0218-the-skyline-problem) |
 | [0327-count-of-range-sum](https://github.com/sarveshh31/DSA/tree/master/0327-count-of-range-sum) |
 | [0761-special-binary-string](https://github.com/sarveshh31/DSA/tree/master/0761-special-binary-string) |
 | [1382-balance-a-binary-search-tree](https://github.com/sarveshh31/DSA/tree/master/1382-balance-a-binary-search-tree) |
@@ -574,6 +580,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Indexed Tree
 |  |
 | ------- |
+| [0218-the-skyline-problem](https://github.com/sarveshh31/DSA/tree/master/0218-the-skyline-problem) |
 | [0327-count-of-range-sum](https://github.com/sarveshh31/DSA/tree/master/0327-count-of-range-sum) |
 ## Topological Sort
 |  |
@@ -582,6 +589,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sweep Line
 |  |
 | ------- |
+| [0218-the-skyline-problem](https://github.com/sarveshh31/DSA/tree/master/0218-the-skyline-problem) |
 | [0391-perfect-rectangle](https://github.com/sarveshh31/DSA/tree/master/0391-perfect-rectangle) |
 ## Trie
 |  |
