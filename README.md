@@ -194,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/sarveshh31/DSA/tree/master/0044-wildcard-matching) |
 | [0067-add-binary](https://github.com/sarveshh31/DSA/tree/master/0067-add-binary) |
 | [0071-simplify-path](https://github.com/sarveshh31/DSA/tree/master/0071-simplify-path) |
+| [0115-distinct-subsequences](https://github.com/sarveshh31/DSA/tree/master/0115-distinct-subsequences) |
 | [0212-word-search-ii](https://github.com/sarveshh31/DSA/tree/master/0212-word-search-ii) |
 | [0282-expression-add-operators](https://github.com/sarveshh31/DSA/tree/master/0282-expression-add-operators) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/sarveshh31/DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/sarveshh31/DSA/tree/master/0044-wildcard-matching) |
 | [0070-climbing-stairs](https://github.com/sarveshh31/DSA/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/sarveshh31/DSA/tree/master/0085-maximal-rectangle) |
+| [0115-distinct-subsequences](https://github.com/sarveshh31/DSA/tree/master/0115-distinct-subsequences) |
 | [0174-dungeon-game](https://github.com/sarveshh31/DSA/tree/master/0174-dungeon-game) |
 | [0233-number-of-digit-one](https://github.com/sarveshh31/DSA/tree/master/0233-number-of-digit-one) |
 | [0312-burst-balloons](https://github.com/sarveshh31/DSA/tree/master/0312-burst-balloons) |
