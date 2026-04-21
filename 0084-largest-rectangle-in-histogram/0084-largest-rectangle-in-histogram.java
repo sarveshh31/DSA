@@ -10,8 +10,8 @@ class Solution {
                 st.pop();
 
                 int nse = i;
-                
                 int pse;
+
                 if(st.isEmpty()){
                     pse = -1;
                 }else{
@@ -19,18 +19,18 @@ class Solution {
                 }
 
                 int area = arr[element] * (nse - pse - 1);
-
                 maxArea = Math.max(area, maxArea);
             }
             st.push(i);
         }
         while(!st.isEmpty()){
             int nse = n;
-            
+
             int element = st.peek();
             st.pop();
 
             int pse;
+
             if(st.isEmpty()){
                 pse = -1;
             }else{
