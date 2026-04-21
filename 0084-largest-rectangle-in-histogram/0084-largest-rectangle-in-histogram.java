@@ -26,18 +26,17 @@ class Solution {
         while(!st.isEmpty()){
             int nse = n;
 
-            int element = st.peek();
+            int ele = st.peek();
             st.pop();
 
             int pse;
-
             if(st.isEmpty()){
                 pse = -1;
             }else{
                 pse = st.peek();
             }
 
-            int area = arr[element] * (nse - pse - 1);
+            int area = arr[ele] * (nse - pse - 1);
             maxArea = Math.max(area, maxArea);
         }
         return maxArea;
