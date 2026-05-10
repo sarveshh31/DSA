@@ -627,4 +627,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0212-word-search-ii](https://github.com/sarveshh31/DSA/tree/master/0212-word-search-ii) |
 | [0336-palindrome-pairs](https://github.com/sarveshh31/DSA/tree/master/0336-palindrome-pairs) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/sarveshh31/DSA/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
