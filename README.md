@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/sarveshh31/DSA/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/sarveshh31/DSA/tree/master/0455-assign-cookies) |
 | [0474-ones-and-zeroes](https://github.com/sarveshh31/DSA/tree/master/0474-ones-and-zeroes) |
+| [0486-predict-the-winner](https://github.com/sarveshh31/DSA/tree/master/0486-predict-the-winner) |
 | [0717-1-bit-and-2-bit-characters](https://github.com/sarveshh31/DSA/tree/master/0717-1-bit-and-2-bit-characters) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sarveshh31/DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0759-set-intersection-size-at-least-two](https://github.com/sarveshh31/DSA/tree/master/0759-set-intersection-size-at-least-two) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0282-expression-add-operators](https://github.com/sarveshh31/DSA/tree/master/0282-expression-add-operators) |
 | [0335-self-crossing](https://github.com/sarveshh31/DSA/tree/master/0335-self-crossing) |
 | [0391-perfect-rectangle](https://github.com/sarveshh31/DSA/tree/master/0391-perfect-rectangle) |
+| [0486-predict-the-winner](https://github.com/sarveshh31/DSA/tree/master/0486-predict-the-winner) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/sarveshh31/DSA/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0840-magic-squares-in-grid](https://github.com/sarveshh31/DSA/tree/master/0840-magic-squares-in-grid) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/sarveshh31/DSA/tree/master/1015-smallest-integer-divisible-by-k) |
@@ -267,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/sarveshh31/DSA/tree/master/0338-counting-bits) |
 | [0410-split-array-largest-sum](https://github.com/sarveshh31/DSA/tree/master/0410-split-array-largest-sum) |
 | [0474-ones-and-zeroes](https://github.com/sarveshh31/DSA/tree/master/0474-ones-and-zeroes) |
+| [0486-predict-the-winner](https://github.com/sarveshh31/DSA/tree/master/0486-predict-the-winner) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/sarveshh31/DSA/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/sarveshh31/DSA/tree/master/1262-greatest-sum-divisible-by-three) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/sarveshh31/DSA/tree/master/1458-max-dot-product-of-two-subsequences) |
@@ -606,6 +609,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0025-reverse-nodes-in-k-group](https://github.com/sarveshh31/DSA/tree/master/0025-reverse-nodes-in-k-group) |
 | [0044-wildcard-matching](https://github.com/sarveshh31/DSA/tree/master/0044-wildcard-matching) |
 | [0233-number-of-digit-one](https://github.com/sarveshh31/DSA/tree/master/0233-number-of-digit-one) |
+| [0486-predict-the-winner](https://github.com/sarveshh31/DSA/tree/master/0486-predict-the-winner) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/sarveshh31/DSA/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 ## Combinatorics
 |  |
@@ -680,4 +684,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/sarveshh31/DSA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+## Minimax
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/sarveshh31/DSA/tree/master/0486-predict-the-winner) |
+## Game Theory
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/sarveshh31/DSA/tree/master/0486-predict-the-winner) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/sarveshh31/DSA/tree/master/0486-predict-the-winner) |
 <!---LeetCode Topics End-->
