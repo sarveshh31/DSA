@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3539-find-sum-of-array-product-of-magical-sequences](https://github.com/sarveshh31/DSA/tree/master/3539-find-sum-of-array-product-of-magical-sequences) |
 | [3581-the-two-sneaky-numbers-of-digitville](https://github.com/sarveshh31/DSA/tree/master/3581-the-two-sneaky-numbers-of-digitville) |
 | [3625-count-number-of-trapezoids-ii](https://github.com/sarveshh31/DSA/tree/master/3625-count-number-of-trapezoids-ii) |
+| [3894-traffic-signal-color](https://github.com/sarveshh31/DSA/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3003-maximize-the-number-of-partitions-after-operations](https://github.com/sarveshh31/DSA/tree/master/3003-maximize-the-number-of-partitions-after-operations) |
 | [3479-count-the-number-of-substrings-with-dominant-ones](https://github.com/sarveshh31/DSA/tree/master/3479-count-the-number-of-substrings-with-dominant-ones) |
 | [3493-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/sarveshh31/DSA/tree/master/3493-maximum-number-of-operations-to-move-ones-to-the-end) |
+| [3894-traffic-signal-color](https://github.com/sarveshh31/DSA/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/sarveshh31/DSA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Dynamic Programming
 |  |
@@ -441,6 +443,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2402-meeting-rooms-iii](https://github.com/sarveshh31/DSA/tree/master/2402-meeting-rooms-iii) |
 | [3433-count-mentions-per-user](https://github.com/sarveshh31/DSA/tree/master/3433-count-mentions-per-user) |
 | [3494-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/sarveshh31/DSA/tree/master/3494-find-the-minimum-amount-of-time-to-brew-potions) |
+| [3894-traffic-signal-color](https://github.com/sarveshh31/DSA/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
